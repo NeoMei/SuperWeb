@@ -343,5 +343,5 @@ shaped the process and the direction structure described in the MIT-licensed
 material.
 
 The MIT license texts of the source projects are available in their
-repositories. SuperWeb itself is released under the MIT License; see
-`LICENSE`.
+repositories. SuperWeb itself is released under the MIT + NO CLAUDE License
+(MITNC-1.0); see `LICENSE`.

@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "description": "A gated, agent-driven web creation skill with a small CLI and browser acceptance.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "bin": {
     "superweb": "bin/superweb.mjs"
   },
